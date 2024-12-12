@@ -43,6 +43,8 @@ It's not a pleasure however, and there is now way to get a mouse working inside 
 
 Networking however, remain a permanent headache. Consensys Unix supports a number of MCA and ISA interfaces (see below), but now of them are available in QEMU. which means the system remains off line. Good ideas welcome! 
 
+<img width="650" alt="Skjermbilde 2024-12-12 kl  18 38 36" src="https://github.com/user-attachments/assets/8e95a205-2246-497b-a606-07356ac944b6" />
+
 **TBC**
 
 ## Hardware support
